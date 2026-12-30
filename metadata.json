@@ -1,0 +1,6 @@
+{
+  "name": "BRICKEA",
+  "description": "Scandinavian flat-pack architecture & 3D physics space-building sandbox with iconic modular furniture, Allen-key assembly, and structural blueprint challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
